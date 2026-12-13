@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self' ws: http://localhost:*"
+    />
+    <meta
+      name="description"
+      content="Missile TacView – a 3D missile technical demonstrator inspired by War Thunder's Sensor View and StatShark."
+    />
+    <title>Missile TacView</title>
+  </head>
+  <body>
+    <main id="app" class="app">
+      <h1 class="visually-hidden">Missile TacView</h1>
+      <div id="viewport" class="viewport" aria-label="3D scene viewport"></div>
+      <div id="hud" class="hud" aria-live="off"></div>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

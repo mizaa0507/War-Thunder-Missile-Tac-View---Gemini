@@ -1,0 +1,1 @@
+{"extends":"../tsconfig.web.json","compilerOptions":{"composite":false,"noEmit":true,"types":["node","vite/client"]},"include":["verification/*.ts"]}

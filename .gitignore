@@ -1,0 +1,22 @@
+node_modules/
+out/
+dist/
+release/
+build/
+tests/.build/
+
+scratch/
+verification-results/
+TacView_Work_Handoff_4B4_2/
+War Thunder Missile Tac View/
+
+*.zip
+*.log
+*.exe
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
